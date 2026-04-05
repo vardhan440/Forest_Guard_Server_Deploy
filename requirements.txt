@@ -1,0 +1,4 @@
+Flask==3.0.2
+firebase-admin==6.4.0
+cloudinary==1.39.0
+gunicorn==21.2.0
